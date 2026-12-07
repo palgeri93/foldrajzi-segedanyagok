@@ -1,5 +1,19 @@
 [
   {
+    "title": "Worldometer – világstatisztikák",
+    "status": "Földrajzi és népességi adatforrás",
+    "description": "Világ- és országstatisztikák, népességi adatok, energia-, víz- és környezeti mutatók. Az élő számlálók statisztikai becsléseket mutatnak.",
+    "more": "Népesség, népességnövekedés, országok összehasonlítása, energia, víz és környezet.",
+    "url": "https://www.worldometers.info/"
+  },
+  {
+    "title": "AtlasBig – térképek és országstatisztikák",
+    "status": "Földrajzi adatforrás és térképes összehasonlítás",
+    "description": "Országok, régiók és városok összehasonlítása interaktív térképeken, rangsorokban és adattáblákban.",
+    "more": "Népesség, gazdaság, mezőgazdaság, infrastruktúra, éghajlat és társadalom.",
+    "url": "https://www.atlasbig.com/"
+  },
+  {
     "title": "Kentucky Egyetem – földtani animációk",
     "status": "Igazolt fájlegyezés • 9 további modul",
     "description": "Az Educational Materials oldalon 14 Flash-modul szerepel. Ezek közül 5 már megtalálható a magyar gyűjteményben: lemeztektonika, felszín alatti vizek, árvizek, tömegmozgások és gleccserek. A module13swf.swf az egyetemi szerveren bájtról bájtra azonos a helyi gleccserfájllal. Az eredeti készítő Smoothstone, a kiadó Houghton Mifflin; az egyetem ezek gyűjtőhelye.",
